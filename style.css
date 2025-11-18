@@ -1,0 +1,233 @@
+/* Reset dan basic */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Layout menggunakan flexbox */
+body {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* -------- SIDEBAR -------- */
+.sidebar {
+    width: 250px;
+    background-color: #1c1c1c;
+    color: #d1d1d1;
+    padding: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.profile-icon {
+    width: 70px;
+    height: 70px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-text {
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.profile-text p {
+    margin: 2px 0;
+}
+
+.btn-profile {
+    display: block;
+    margin: 0 auto 30px auto;
+    background-color: transparent;
+    color: #1a73e8;
+    border: 1px solid #1a73e8;
+    border-radius: 20px;
+    padding: 6px 25px;
+    font-size: 12px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.sidebar-section {
+    margin-bottom: 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    color: #c0bfbf;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px dotted #7a7a7a;
+    margin-top: 6px;
+}
+
+.report-link {
+    color: #1a73e8;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+.report-link:hover {
+    text-decoration: underline;
+}
+
+/* -------- KONTEN UTAMA -------- */
+.main-content-container {
+    max-width: 900px;
+    background-color: #202020; /* background utama post */
+    margin: 0 auto;
+    padding: 40px 30px 60px;
+    box-sizing: border-box;
+    flex: 1; /* Agar konten utama mengisi sisa ruang */
+}
+
+.main-header {
+    position: relative;
+    padding-top: 60px;
+    padding-bottom: 20px;
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    min-height: 300px; /* Tambahkan tinggi minimum agar background terlihat */
+    
+    /* Ganti URL dengan gambar dari Imgur */
+    background-image: url('https://photos.google.com/album/AF1QipMfr0WoB_ruBv1RpKTBR-IeRUR-H4m6dSZDjE53/photo/AF1QipPWgXcdzQbe4kZxAzlPLvdqKOLcwOacEPpv5Ir_'); /* Ganti dengan URL gambar langsung dari album Imgur */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Opsional: Overlay gelap agar teks lebih terlihat */
+.main-header::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); /* Kurangi opacity agar background sedikit terlihat */
+    z-index: -1;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    position: relative; /* Pastikan teks di atas overlay */
+    z-index: 1;
+}
+
+.main-nav a {
+    color: #d0d0d0;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 10px;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+.post {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 8px;
+    color: #cccccc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.8);
+    margin-bottom: 20px; /* Tambahkan margin untuk jarak antar post */
+}
+
+.post h2 {
+    font-size: 22px;
+    margin: 0 0 6px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.post time {
+    font-size: 12px;
+    color: #999999;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.post-image {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.post-image img {
+    max-width: 100%;
+    border-radius: 5px;
+    display: block;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.7);
+}
+
+.share-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    color: #ccc;
+    cursor: pointer;
+    filter: drop-shadow(0 0 1px black);
+    transition: color 0.3s ease;
+}
+
+.share-btn:hover {
+    color: #1e90ff;
+}
+
+.post p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    color: #c8c8c8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+    }
+    .main-content-container {
+        padding: 20px;
+    }
+    .post {
+        margin: 20px;
+    }
+}

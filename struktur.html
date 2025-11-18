@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>JEJAK UMKM & KULINER PALANGKARAYA</title>
+    <style>
+        /* Reset dan basic */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { height: 100%; font-family: 'Arial', sans-serif; background-color: #121212; color: #e0e0e0; }
+        body { display: flex; min-height: 100vh; }
+
+        /* Sidebar */
+        .sidebar { width: 250px; background-color: #1c1c1c; color: #d1d1d1; padding: 20px; height: 100vh; box-sizing: border-box; }
+        .profile-icon { width: 70px; height: 70px; border: 1px solid #ccc; border-radius: 50%; margin: 0 auto 10px auto; display: flex; align-items: center; justify-content: center; }
+        .profile-text { text-align: center; font-weight: 600; font-size: 14px; line-height: 1.2; margin-bottom: 20px; }
+        .profile-text p { margin: 2px 0; }
+        .btn-profile { display: block; margin: 0 auto 30px auto; background-color: transparent; color: #1a73e8; border: 1px solid #1a73e8; border-radius: 20px; padding: 6px 25px; font-size: 12px; text-transform: uppercase; cursor: pointer; }
+        .sidebar-section { margin-bottom: 20px; }
+        .section-header { display: flex; justify-content: space-between; color: #c0bfbf; font-weight: 700; font-size: 14px; cursor: pointer; user-select: none; }
+        hr { border: none; border-top: 1px dotted #7a7a7a; margin-top: 6px; }
+        .report-link { color: #1a73e8; font-size: 14px; text-decoration: none; cursor: pointer; user-select: none; }
+        .report-link:hover { text-decoration: underline; }
+
+        /* Konten utama */
+        .main-content-container { max-width: 900px; background-color: #202020; margin: 0 auto; padding: 40px 30px 60px; box-sizing: border-box; }
+        .main-header { position: relative; padding-top: 60px; padding-bottom: 20px; text-align: center; color: white; font-weight: 700; background-image: url('https://i.imgur.com/IeHqYOy.jpg'); background-repeat: no-repeat; background-position: center; background-size: cover; }
+        .main-header::before { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.5); z-index: -1; }
+        .main-header h1 { font-size: 28px; margin: 0 0 12px; text-transform: uppercase; letter-spacing: 1.2px; }
+        .main-nav a { color: #d0d0d0; text-decoration: none; font-size: 12px; margin: 0 10px; font-weight: 600; }
+        .main-nav a:hover { text-decoration: underline; }
+        .post { background-color: #1c1c1c; padding: 20px; border-radius: 8px; color: #cccccc; box-shadow: 0 2px 5px rgba(0,0,0,0.8); }
+        .post h2 { font-size: 22px; margin: 0 0 6px; color: #ffffff; font-weight: 700; }
+        .post time { font-size: 12px; color: #999999; display: block; margin-bottom: 20px; }
+        .post-image { position: relative; margin-bottom: 20px; }
+        .post-image img { max-width: 100%; border-radius: 5px; display: block; box-shadow: 0 3px 10px rgb(0 0 0 / 0.7); }
+        .share-btn { position: absolute; top: 10px; right: 10px; background: transparent; border: none; font-size: 20px; color: #ccc; cursor: pointer; filter: drop-shadow(0 0 1px black); transition: color 0.3s ease; }
+        .share-btn:hover { color: #1e90ff; }
+        .post p { font-size: 14px; line-height: 1.5; margin-bottom: 15px; color: #c8c8c8; }
+    </style>
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <div class="profile-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="white" width="40" height="40" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-3.31 0-6 2.69-6 6h2a4 4 0 0 1 8 0h2c0-3.31-2.69-6-6-6z"/></svg>
+        </div>
+        <div class="profile-text">
+            <p>JEJAK UMKM & KULINER</p>
+            <p>PALANGKARAYA</p>
+        </div>
+        <button class="btn-profile">KUNJUNGI PROFIL</button>
+        <div class="sidebar-section">
+            <div class="section-header">
+                <span>Arsip</span>
+                <span class="arrow">&#9662;</span>
+            </div>
+            <hr />
+        </div>
+        <div class="sidebar-section">
+            <div class="section-header">
+                <span>Label</span>
+                <span class="arrow">&#9662;</span>
+            </div>
+            <hr />
+        </div>
+        <a href="#" class="report-link">Laporkan Penyalahgunaan</a>
+    </div>
+
+    <!-- KONTEN UTAMA -->
+    <div class="main-content-container">
+        <header class="main-header">
+            <h1>JEJAK UMKM & KULINER PALANGKARAYA</h1>
+            <nav class="main-nav">
+                <a href="#">TENTANG KAMI</a>
+                <a href="#">KEBIJAKAN PRIVASI</a>
+            </nav>
+        </header>
+        <article class="post">
+            <h2>Rumah Makan Shanghai Palangkaraya</h2>
+            <time datetime="2025-10-23">- Oktober 23, 2025</time>
+            <div class="post-image">
+                <img src="https://i.ibb.co/589qPSs/rm-shanghai.jpg" alt="Rumah Makan Shanghai Palangkaraya" />
+                <button class="share-btn" aria-label="Share">&#x1F517;</button>
+            </div>
+            <p>Kota Palangkaraya, ibu kota Provinsi Kalimantan Tengah, tidak hanya terkenal dengan keindahan alam dan sungai Kahayan yang membelah kota. Kota ini juga menyimpan berbagai destinasi kuliner menarik yang sayang untuk dilewatkan. Salah satu yang paling legendaris dan selalu ramai dikunjungi adalah Rumah Makan Shanghai yang berlokasi di Jalan Soekarno.</p>
+            <p>Rumah Makan Shanghai menempati lokasi yang sangat strategis di salah satu jalan utama...</p>
+        </article>
+    </div>
+</body>
+</html>
+
